@@ -1,0 +1,414 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* nav-bar */
+#nav-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-brand img {
+  height: 50px;
+  margin-left: 20px;
+}
+
+/* .navbar-nav {
+  margin-left: auto;
+} */
+
+.navbar-nav li {
+  margin: 0 10px;
+}
+
+.navbar-nav li a {
+  color: #555555 !important;
+  font-weight: 600;
+  float: right;
+}
+
+.navbar-nav li a:hover {
+  color: #ff9000 !important;
+}
+
+/* carousel */
+#slider {
+  width: 100%;
+  position: relative;
+}
+
+.carousel-inner {
+  height: 90vh;
+}
+
+.carousel-caption {
+  top: 50%;
+}
+
+.carousel-caption h5 {
+  font-size: 3em;
+}
+
+/* about us */
+#about {
+  padding: 50px 0;
+  color: #555;
+}
+
+.progress {
+  border-radius: 20px !important;
+  margin-bottom: 35px;
+}
+
+.progress-bar {
+  background-color: #ff9000 !important;
+  border-radius: 20px;
+}
+
+#about .about-progress p {
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+/* services */
+#service {
+  padding: 50px 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(../img/12.jpg);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #fff;
+}
+
+#service h1::after {
+  content: "";
+  display: block;
+  background-color: #fff;
+  height: 4px;
+  width: 150px;
+  margin: 15px auto;
+}
+
+#service .icon {
+  font-size: 40px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+#service .col-lg-3:hover {
+  background-color: #ff9000;
+  transition: 0.5s;
+}
+
+/* our team */
+#team {
+  padding: 50px 0;
+  color: #555555;
+}
+
+/* pengulangan h1 */
+h1::after {
+  content: "";
+  display: block;
+  background-color: #ff9000;
+  height: 4px;
+  width: 150px;
+  margin: 15px auto;
+}
+
+.profile-box {
+  margin-top: 30px;
+}
+
+.profile-box .imgbox img {
+  filter: grayscale(1);
+}
+
+.profile-box .imgbox img:hover {
+  filter: grayscale(0);
+}
+
+.profile-box .fa-brands {
+  color: #ff9000;
+  background-color: #fff;
+  padding: 4px;
+  border-radius: 50%;
+}
+
+.profile-box .imgbox {
+  position: relative;
+}
+
+.profile-box .imgbox ul li {
+  display: inline-block;
+  padding: 5px;
+}
+
+.profile-box .imgbox ul {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 0;
+  opacity: 0;
+}
+
+.profile-box .imgbox:hover ul {
+  opacity: 1;
+  transition: 0.5s;
+}
+
+.profile-box h2 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ff9000;
+  margin-top: 15px;
+}
+
+.profile-box h3 {
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+/* PROMOMO */
+#promo {
+  padding: 50px 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(../img/12.jpg);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #fff;
+}
+
+#promo .container {
+  text-align: center;
+}
+
+#promo .container .text-center {
+  font-weight: initial;
+}
+#promo .container .text-center::after {
+  content: none;
+}
+
+#promo .container .read-more {
+  background-color: blue;
+  padding: 3px 10px;
+  display: inline-block;
+  border-radius: 5%;
+  margin-top: 50px;
+}
+
+#promo .btn {
+  margin-top: 50px;
+}
+
+/* PRICE PLANS */
+#price-plans {
+  padding: 50px 0;
+  background-color: #cbcbcb;
+}
+
+#price-plans .container {
+  justify-content: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+#price-plans .card-head {
+  text-align: center;
+  background-color: #ff9000;
+  color: white;
+  padding: 15px;
+}
+
+#price-plans .card-head .card-title,
+#price-plans .card-head .harga {
+  font-weight: bolder;
+}
+
+#price-plans .card-head .kecil {
+  font-size: 0.7em;
+}
+
+/* BODY CARD */
+#price-plans .card-body {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.fitur {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* STYLE UMUM ICON*/
+.fitur i {
+  font-size: 11px;
+  padding: 6px;
+  border-radius: 50%;
+  color: white;
+}
+
+/* CHECK = HIJAU*/
+.fitur i.fa-check {
+  background-color: #28a745;
+}
+
+/* X = MERAH */
+.fitur i.fa-x {
+  background-color: #dc3545;
+}
+
+#price-plans .container .custom-btn {
+  background-color: #ff9000;
+  color: white;
+  border: none;
+  padding: 10px 40px;
+  width: fit-content;
+  display: block;
+  margin: 20px auto;
+  justify-content: center;
+  text-align: center;
+  border-radius: 5px;
+  text-decoration: none;
+  margin: 40px auto 0 auto;
+}
+
+/* TESTIMONIALS */
+#testi {
+  padding: 50px 0;
+}
+
+#testi .row {
+  margin-top: 80px;
+}
+
+.testi-box {
+  padding: 70px 10px 10px;
+  background-color: #efefef;
+  position: relative;
+}
+
+.testi-box:hover {
+  box-shadow: 0 2px 15px #555;
+  transition: 0.5s;
+}
+
+.testi-box img {
+  width: 120px;
+  height: 120px;
+  border: 10px solid #fff;
+  border-radius: 50%;
+  position: absolute;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.testi-box blockquote {
+  line-height: 30px;
+}
+
+.testi-box blockquote::before,
+.testi-box blockquote::after {
+  content: '"';
+  font-size: 2em;
+  color: #ff9000;
+}
+
+.testi-box h3 {
+  font-size: 20px;
+  margin-top: 15px;
+  color: #ff9000;
+  font-weight: 600;
+}
+
+.testi-box span {
+  font-size: 16px;
+  color: #555;
+}
+/* CONTACT US */
+#contact {
+  padding: 50px 0;
+  background-color: #efefef;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group .form-control {
+  border: none;
+}
+
+.info-box {
+  background-color: #fff;
+  margin: 0 0 10px;
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+
+.info-box .fa-solid,
+.info-box .fa-brands {
+  color: #ff9000;
+  margin: 3px;
+}
+
+footer {
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+  padding: 30px;
+}
+
+footer a {
+  color: #ff9000;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 991px) {
+  /* slider */
+  .carousel-inner {
+    height: 60vh;
+  }
+
+  /* About us */
+  .about-progress {
+    padding-top: 50px;
+  }
+
+  /* Testi */
+  #testi .mobile-testi {
+    margin-top: 80px;
+  }
+
+  /* Contact */
+  .info-box {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 991px) {
+  /* slider */
+  .carousel-inner {
+    height: 40vh;
+  }
+}
+
+@media (max-width: 991px) {
+  /* slider */
+  .carousel-inner {
+    height: 30vh;
+  }
+}
